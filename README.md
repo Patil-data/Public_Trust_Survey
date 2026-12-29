@@ -38,4 +38,4 @@ python make_slides.py
 ## Data source
 General Social Survey, NORC at the University of Chicago (https://gss.norc.org), accessed through the `gssr` R package by Kieran Healy.
 
-Built with help from an AI coding tool.
+
