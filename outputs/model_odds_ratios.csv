@@ -1,0 +1,13 @@
+,odds_ratio
+party_Republican,3.41
+party_Other,2.55
+party_Independent,1.74
+year,1.18
+sex_Male,1.13
+race_White,0.94
+age,0.92
+education_High school,0.9
+education_Bachelor,0.72
+race_Other,0.67
+education_Less than high school,0.66
+education_Graduate,0.55

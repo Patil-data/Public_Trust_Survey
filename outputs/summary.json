@@ -1,0 +1,24 @@
+{
+  "respondents": 75699,
+  "first_year": 1973,
+  "last_year": 2024,
+  "distrust_first": 14.5,
+  "distrust_last": 55.0,
+  "party_2024": {
+    "Democrat": 33.1,
+    "Independent": 54.7,
+    "Republican": 77.9
+  },
+  "party_2000": {
+    "Democrat": 35.3,
+    "Independent": 39.9,
+    "Republican": 50.4
+  },
+  "chi2_2024": 156.5,
+  "p_value": 1.0301186435925215e-34,
+  "cramers_v": 0.28,
+  "model_rows": 21124,
+  "auc": 0.646,
+  "accuracy": 0.612,
+  "baseline": 0.536
+}

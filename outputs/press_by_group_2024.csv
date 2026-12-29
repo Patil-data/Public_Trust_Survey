@@ -1,0 +1,10 @@
+group_type,group_name,pct_hardly_any,n
+Education,Associate,62.2,208
+Education,Bachelor,52.3,477
+Education,Graduate,43.1,311
+Education,High school,59.4,949
+Education,Less than high school,49.9,195
+Age,18-29,49.9,274
+Age,30-44,56.0,579
+Age,45-64,58.1,675
+Age,65+,52.8,558
